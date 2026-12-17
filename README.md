@@ -8,10 +8,10 @@ When tapped by a phone with an NFC module, this business card can display any te
 The price of the order at JLCPCB is $46.22
 
 ## Screenshots
-![PCB in 3D Viewer](screenshots\PCB in 3D Viewer.png)
+![PCB in 3D Viewer](screenshots/PCB%20in%203D%20Viewer.png)
 
-![PCB in PCB Editor](screenshots\PCB in PCB Editor.png)
+![PCB in PCB Editor](screenshots/PCB%20in%20PCB%20Editor.png)
 
-![Bill of Materials in JLCPCB](screenshots\Bill of Materials in JLCPCB.png)
+![Bill of Materials in JLCPCB](screenshots/Bill%20of%20Materials%20in%20JLCPCB.png)
 
-![PCB in Schematic Editor](screenshots\PCB in Schematic Editor.png)
+![PCB in Schematic Editor](screenshots/PCB%20in%20Schematic%20Editor.png)
